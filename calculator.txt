@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Calculator</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color: blue;
+    font-family: Arial;
+}
+.calculator{
+  background:white;
+   padding:20px;
+    width:240px;
+     border-radius:10px;
+}
+.display{
+   height:40px;
+   background:white;
+   margin-bottom:15px;
+  border-radius:6px;
+  text-align:right;
+  padding:8px;
+  font-size:18px;
+}
+button{
+    width:45px;
+    height:40px;
+    margin:5px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+}
+.number{
+    background: blue;
+}
+.Operators{
+    background:gold;
+}
+.clear{
+    background:red;
+    color:white;
+}
+.equal{
+    width:200px;
+    background:red;
+    color:white;
+}
+</style>
+</head>
+<body>
+
+<div class="calculator">
+    <div class="display">8.3 + 1.7</div>
+    <button class="Operators">+</button>
+    <button class="Operators">-</button>
+    <button class="Operators">*</button>
+    <button class="Operators">/</button>
+    <br>
+    <button class="number">7</button>
+    <button class="number">8</button>
+    <button class="number">9</button>
+    <button class="number">4</button>
+    <br>
+    <button class="number">5</button>
+    <button class="number">6</button>
+    <button class="number">1</button>
+    <button class="number">2</button>
+    <br>
+    <button class="number">3</button>
+    <button class="number">0</button>
+    <button class="number">.</button>
+    <button class="clear">C</button>
+    <br>
+    <button class="equal">=</button>
+</div>
+</body>
+</html>
